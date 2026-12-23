@@ -1,0 +1,48 @@
+SOCCER - HIGH BUT REASONABLE RISK BETS
+======================================
+
+
+26-27 December (14 bets)
+----------------------------------------
+Date         League      Match                                     Bet                                 Code      Price  Estimate  My model  Price implies  Break-even  Reason
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+26/12 18:30  England 1   Hull City - Liverpool                     Hull City win or draw               1X         2.45       49%       70%            38%         41%  Hull City at home 3-5-0, Liverpool away 4-2-1 (W-D-L)
+27/12 16:00  Belgium 1   Genk - Lommel United                      Lommel United win or draw           X2         3.10       36%       47%            30%         32%  Genk at home 5-1-1, Lommel United away 2-4-1 (W-D-L)
+27/12 10:00  Australia   Adelaide United - Central Coast Mariners  Central Coast Mariners win or draw  X2         2.10       51%       65%            45%         48%  Adelaide United at home 0-2-2, Central Coast Mariners away 1-1-2 (W-D-L)
+26/12 16:00  Scotland 1  Falkirk - Dundee United                   Falkirk to win                      1          2.60       40%       48%            36%         38%  Falkirk at home 4-2-3, Dundee United away 4-2-3 (W-D-L)
+26/12 13:30  England 2   Bolton - Burnley                          Bolton to win                       1          2.20       46%       55%            42%         45%  Bolton at home 4-1-6, Burnley away 2-3-6 (W-D-L)
+26/12 20:45  Belgium 1   Raal La Louviere - Waasland Beveren       Raal La Louviere to win             1          2.75       37%       43%            34%         36%  Raal La Louviere at home 2-2-3, Waasland Beveren away 0-2-5 (W-D-L)
+26/12 16:00  England 2   Wolverhampton - Swansea                   Swansea win or draw                 X2         2.40       42%       48%            39%         42%  Wolverhampton at home 7-3-1, Swansea away 5-1-5 (W-D-L)
+27/12 15:00  England 1   Coventry - Chelsea                        Coventry win or draw                1X         2.20       45%       48%            44%         45%  Coventry at home 4-0-4, Chelsea away 2-1-4 (W-D-L)
+26/12 16:00  England 2   Preston - Derby                           Preston to win                      1          2.40       41%       45%            39%         42%  Preston at home 2-2-7, Derby away 2-3-6 (W-D-L)
+27/12 12:30  Italy B     Modena - Palermo                          Modena to win                       1          2.20       44%       49%            42%         45%  Modena at home 7-1-1, Palermo away 4-4-1 (W-D-L)
+27/12 15:00  Italy B     Mantova - Padova                          Padova win or draw                  X2         2.50       39%       41%            38%         40%  Mantova at home 3-4-2, Padova away 2-2-5 (W-D-L)
+26/12 16:00  England 2   Cardiff - Millwall                        Cardiff to win                      1          2.00       49%       54%            46%         50%  Cardiff at home 6-4-1, Millwall away 3-2-6 (W-D-L)
+27/12 15:00  Italy B     Arezzo - Vicenza                          Over 2.5 goals                      Over 2.5   2.10       46%       50%            44%         48%  3+ goals: Arezzo 10 of 18, Vicenza 12 of 18
+26/12 16:00  England 4   Chesterfield Fc - Northampton Town        Northampton Town win or draw        X2         2.30       42%       43%            41%         43%  Chesterfield Fc at home 6-3-1, Northampton Town away 1-5-4 (W-D-L)
+
+
+28 December - 10 January (14 bets)
+----------------------------------------
+Date         League      Match                         Bet                          Code      Price  Estimate  My model  Price implies  Break-even  Reason
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+03/01 18:00  Italy A     Parma - Napoli                Parma win or draw            1X         2.90       38%       48%            33%         34%  Parma at home 2-2-4, Napoli away 2-3-3 (W-D-L)
+09/01 15:30  Germany 1   Paderborn - Lipsia            Paderborn win or draw        1X         2.35       45%       57%            39%         43%  Paderborn at home 3-1-3, Lipsia away 2-1-4 (W-D-L)
+02/01 15:00  Italy A     Torino - Venezia              Torino to win                1          2.25       46%       57%            41%         44%  Torino at home 3-1-4, Venezia away 0-1-6 (W-D-L)
+28/12 21:45  Portugal 1  Porto - Nacional Madeira      Goal (both teams score)      Goal       2.40       43%       50%            39%         42%  Both scored: Porto 8 of 15, Nacional Madeira 6 of 15
+10/01 17:30  Germany 1   Amburgo - Bayer Leverkusen    Amburgo win or draw          1X         2.70       38%       44%            35%         37%  Amburgo at home 3-1-2, Bayer Leverkusen away 4-1-2 (W-D-L)
+03/01 16:15  Spain 2     Cadice - Albacete             Cadice to win                1          2.50       41%       49%            37%         40%  Cadice at home 2-3-5, Albacete away 1-3-6 (W-D-L)
+04/01 21:00  Spain 1     Betis - Alavés                Alavés win or draw           X2         2.10       48%       57%            44%         48%  Betis at home 5-1-2, Alavés away 1-4-3 (W-D-L)
+03/01 20:45  France 1    Lens - Paris Saint-germain    Lens win or draw             1X         2.25       44%       47%            43%         44%  Lens at home 3-1-3, Paris Saint-germain away 6-2-0 (W-D-L)
+04/01 19:00  Spain 2     Leganes - Celta De Vigo B     Celta De Vigo B win or draw  X2         2.00       49%       55%            47%         50%  Leganes at home 3-3-3, Celta De Vigo B away 1-3-5 (W-D-L)
+02/01 17:00  France 1    Brest - Marsiglia             Brest to win                 1          2.60       37%       39%            36%         38%  Brest at home 3-1-3, Marsiglia away 5-0-2 (W-D-L)
+02/01 16:15  Spain 1     Levante - Valencia            Levante to win               1          2.50       39%       41%            37%         40%  Levante at home 2-3-3, Valencia away 4-2-2 (W-D-L)
+03/01 18:30  Spain 2     Las Palmas - Tenerife         Over 2.5 goals               Over 2.5   2.00       48%       51%            46%         50%  3+ goals: Las Palmas 11 of 19, Tenerife 6 of 19
+09/01 15:30  Germany 1   Hoffenheim - Elversberg Saar  Elversberg Saar win or draw  X2         2.15       44%       45%            44%         47%  Hoffenheim at home 4-0-3, Elversberg Saar away 2-1-4 (W-D-L)
+02/01 21:00  Spain 2     Granada - Almería             Granada to win               1          2.45       39%       42%            37%         41%  Granada at home 5-2-2, Almería away 5-1-3 (W-D-L)
+
+High but reasonable risk = an estimated 35-52% chance to win, at a Sisal price between 2.00 and 3.50. Expect more than half of these bets to lose. One bet per match, best value first.
+Estimate = one third my goals model + two thirds the Sisal price with the bookmaker margin removed. Break-even = how often the bet must win at that price.
+Test of the model on 1,426 past matches this season (15 leagues), same bet types and range: 45% predicted, 49% won.
+Away wins and Over 3.5 are left out because the test showed the model overrates them.
+Injuries, suspensions and line-ups are NOT included. Prices are from the Sisal PDF of 23/12/2026 and can change. No result is guaranteed.

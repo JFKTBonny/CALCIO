@@ -1,0 +1,251 @@
+BASKETBALL AND HOCKEY PREDICTIONS (23-30 December 2026)
+=======================================================
+
+
+BASKETBALL NBA (40 games, strongest first)
+--------------------------------------------------
+Italian time  Home                    Away                    Pick to win             Estimate  My model  US odds imply  Fair price  Confidence  Expected points  US points line  Absences and fatigue
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+24/12 02:00   Milwaukee Bucks         Minnesota Timberwolves  Minnesota Timberwolves       79%       80%            79%        1.26  High                    229           228.5  Bucks without: Tyler Herro, Myles Turner; Timberwolves without: Anthony Edwards, Donte DiVincenzo
+24/12 01:30   Brooklyn Nets           San Antonio Spurs       San Antonio Spurs            78%       75%            81%        1.28  High                    222           216.5  Spurs without: De'Aaron Fox, Keldon Johnson
+28/12 00:00   Orlando Magic           Milwaukee Bucks         Orlando Magic                75%       75%              -        1.34  Medium                  224               -  Magic without: Paolo Banchero, Franz Wagner; Bucks without: Tyler Herro, Myles Turner; second game in two days: Magic
+27/12 04:30   LA Clippers             Memphis Grizzlies       Memphis Grizzlies            72%       72%              -        1.38  Medium                  222               -  Clippers without: Bradley Beal; Grizzlies without: Cedric Coward (doubt), Ty Jerome
+24/12 01:30   Boston Celtics          Portland Trail Blazers  Boston Celtics               72%       67%            77%        1.39  High                    218           215.5  Celtics without: Neemias Queta (doubt); Blazers without: Damian Lillard, Shaedon Sharpe
+24/12 04:00   Sacramento Kings        Dallas Mavericks        Dallas Mavericks             72%       77%            66%        1.40  High                    226           226.5  Kings without: Domantas Sabonis (doubt), Keegan Murray; Mavericks without: Kyrie Irving, Dereck Lively II, P.J. Washington; second game in two days: Mavericks
+24/12 01:30   Miami Heat              Chicago Bulls           Miami Heat                   71%       67%            74%        1.41  High                    240           237.5
+26/12 21:30   Atlanta Hawks           Charlotte Hornets       Atlanta Hawks                71%       71%              -        1.41  Medium                  216               -  Hawks without: CJ McCollum, Jalen Johnson; Hornets without: Kon Knueppel
+24/12 01:30   New York Knicks         Utah Jazz               New York Knicks              71%       69%            72%        1.42  High                    218           223.5  Knicks without: Jalen Brunson (doubt); Jazz without: Darryn Peterson
+25/12 23:00   Los Angeles Lakers      Philadelphia 76ers      Los Angeles Lakers           70%       68%            72%        1.42  High                    227           226.5  76ers without: LeBron James, Joel Embiid
+28/12 00:00   Miami Heat              Charlotte Hornets       Miami Heat                   70%       70%              -        1.43  Medium                  223               -  Hornets without: Kon Knueppel; second game in two days: Hornets
+27/12 21:30   Houston Rockets         Oklahoma City Thunder   Houston Rockets              70%       70%              -        1.43  Medium                  226               -  Rockets without: Jabari Smith Jr.; Thunder without: Jalen Williams, Chet Holmgren
+24/12 01:30   Philadelphia 76ers      Houston Rockets         Houston Rockets              69%       69%            69%        1.45  Medium                  225           224.5  76ers without: LeBron James, Joel Embiid; Rockets without: Jabari Smith Jr.
+25/12 20:30   Boston Celtics          Miami Heat              Boston Celtics               68%       70%            67%        1.46  Medium                  227           226.5  Celtics without: Neemias Queta (doubt)
+28/12 01:00   San Antonio Spurs       Atlanta Hawks           San Antonio Spurs            68%       68%              -        1.46  Medium                  222               -  Spurs without: De'Aaron Fox, Keldon Johnson; Hawks without: CJ McCollum, Jalen Johnson; second game in two days: Hawks
+28/12 00:00   New York Knicks         Brooklyn Nets           New York Knicks              68%       68%              -        1.47  Medium                  217               -  Knicks without: Jalen Brunson (doubt); second game in two days: Nets
+24/12 02:00   Memphis Grizzlies       Toronto Raptors         Memphis Grizzlies            67%       65%            70%        1.49  Medium                  222           217.5  Grizzlies without: Cedric Coward (doubt), Ty Jerome; Raptors without: Jakob Poeltl, Scottie Barnes, Kawhi Leonard; second game in two days: Raptors
+26/12 19:00   Washington Wizards      Portland Trail Blazers  Portland Trail Blazers       66%       66%              -        1.51  Medium                  224               -  Blazers without: Damian Lillard, Shaedon Sharpe
+27/12 02:00   Chicago Bulls           Detroit Pistons         Detroit Pistons              65%       65%              -        1.54  Medium                  229               -  Pistons without: Jalen Duren, Cade Cunningham
+24/12 01:00   Washington Wizards      Cleveland Cavaliers     Cleveland Cavaliers          64%       54%            73%        1.57  Medium                  231           227.5  second game in two days: Wizards
+24/12 04:00   Los Angeles Lakers      Denver Nuggets          Los Angeles Lakers           63%       64%            62%        1.58  Medium                  232           233.5
+24/12 01:00   Orlando Magic           Charlotte Hornets       Orlando Magic                62%       66%            58%        1.61  Medium                  210           208.5  Magic without: Paolo Banchero, Franz Wagner; Hornets without: Kon Knueppel
+26/12 02:00   Minnesota Timberwolves  Oklahoma City Thunder   Minnesota Timberwolves       62%       65%            59%        1.61  Medium                  224           226.5  Timberwolves without: Anthony Edwards, Donte DiVincenzo; Thunder without: Jalen Williams, Chet Holmgren
+24/12 04:30   LA Clippers             Golden State Warriors   Golden State Warriors        62%       62%            62%        1.62  Medium                  225           227.5  Clippers without: Bradley Beal; Warriors without: Draymond Green, Stephen Curry, Jimmy Butler III, Kristaps Porzingis; second game in two days: Warriors
+27/12 02:00   Dallas Mavericks        Phoenix Suns            Dallas Mavericks             62%       62%              -        1.62  Medium                  227               -  Mavericks without: Kyrie Irving, Dereck Lively II, P.J. Washington; Suns without: Dillon Brooks, Mark Williams
+28/12 00:00   Cleveland Cavaliers     Washington Wizards      Cleveland Cavaliers          62%       62%              -        1.62  Medium                  231               -  second game in two days: Wizards
+28/12 02:30   Golden State Warriors   Minnesota Timberwolves  Minnesota Timberwolves       61%       61%              -        1.64  Medium                  225               -  Warriors without: Draymond Green, Stephen Curry, Jimmy Butler III, Kristaps Porzingis; Timberwolves without: Anthony Edwards, Donte DiVincenzo
+25/12 18:00   New York Knicks         San Antonio Spurs       San Antonio Spurs            61%       62%            59%        1.65  Medium                  212           214.5  Knicks without: Jalen Brunson (doubt); Spurs without: De'Aaron Fox, Keldon Johnson
+28/12 00:00   Sacramento Kings        Utah Jazz               Utah Jazz                    60%       60%              -        1.66  Medium                  227               -  Kings without: Domantas Sabonis (doubt), Keegan Murray; Jazz without: Darryn Peterson; second game in two days: Jazz
+27/12 00:00   Brooklyn Nets           New Orleans Pelicans    Brooklyn Nets                60%       60%              -        1.67  Low                     232               -  Pelicans without: Bennedict Mathurin
+28/12 03:00   LA Clippers             Philadelphia 76ers      Philadelphia 76ers           59%       59%              -        1.70  Low                     223               -  Clippers without: Bradley Beal; 76ers without: LeBron James, Joel Embiid; second game in two days: Clippers
+24/12 02:00   New Orleans Pelicans    Oklahoma City Thunder   Oklahoma City Thunder        58%       66%            49%        1.74  Low                     230           227.5  Pelicans without: Bennedict Mathurin; Thunder without: Jalen Williams, Chet Holmgren; second game in two days: Thunder
+26/12 23:00   Utah Jazz               Indiana Pacers          Indiana Pacers               57%       57%              -        1.74  Low                     228               -  Jazz without: Darryn Peterson; Pacers without: Ivica Zubac (doubt), Tyrese Haliburton
+28/12 01:00   Detroit Pistons         Portland Trail Blazers  Detroit Pistons              56%       56%              -        1.77  Low                     220               -  Pistons without: Jalen Duren, Cade Cunningham; Blazers without: Damian Lillard, Shaedon Sharpe; second game in two days: Pistons
+28/12 02:00   Denver Nuggets          Indiana Pacers          Denver Nuggets               56%       56%              -        1.79  Low                     230               -  Pacers without: Ivica Zubac (doubt), Tyrese Haliburton; second game in two days: Pacers
+24/12 03:00   Phoenix Suns            Indiana Pacers          Phoenix Suns                 55%       53%            56%        1.82  Low                     228           225.5  Suns without: Dillon Brooks, Mark Williams; Pacers without: Ivica Zubac (doubt), Tyrese Haliburton
+28/12 03:00   Los Angeles Lakers      Memphis Grizzlies       Los Angeles Lakers           54%       54%              -        1.84  Low                     226               -  Grizzlies without: Cedric Coward (doubt), Ty Jerome; second game in two days: Grizzlies
+27/12 01:00   Orlando Magic           Toronto Raptors         Orlando Magic                54%       54%              -        1.84  Low                     219               -  Magic without: Paolo Banchero, Franz Wagner; Raptors without: Jakob Poeltl, Scottie Barnes, Kawhi Leonard
+24/12 01:00   Atlanta Hawks           Detroit Pistons         Atlanta Hawks                51%       49%            53%        1.94  Low                     222           219.5  Hawks without: CJ McCollum, Jalen Johnson; Pistons without: Jalen Duren, Cade Cunningham; second game in two days: Pistons
+26/12 04:30   Golden State Warriors   Denver Nuggets          Golden State Warriors        51%       52%            49%        1.98  Low                     230           234.5  Warriors without: Draymond Green, Stephen Curry, Jimmy Butler III, Kristaps Porzingis
+
+Estimate = average of my model and the US odds (DraftKings via ESPN, margin removed). Games without odds yet use my model only and are never rated High.
+Test on 135 December games (model only): 60% of picks correct. Picks at 70% or more won 31 of 41; picks at 60-70% won only 21 of 45.
+Fair price = the decimal price that breaks even if the estimate is right. A lower bookmaker price is poor value.
+Absences are listed for information and are NOT in my model. Data: 23/12/2026. Check line-ups before the game. No result is guaranteed.
+
+
+EUROLEAGUE (15 games, strongest first)
+--------------------------------------------------
+Italian time  Home              Away                Pick to win         Estimate  Home W-L  Away W-L  Fair price  Confidence  Expected points  Expected margin  Absences
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+30/12 20:00   ASVEL             Olympiacos Piraeus  Olympiacos Piraeus       87%      4-15      15-4        1.15  High                    176               13  ASVEL without: Mathis Dossou-Yovo; Olympiacos Piraeus without: Jean Montero, Tyler Dorsey, Tyson Ward (doubt)
+23/12 20:00   Crvena Zvezda     Baskonia            Crvena Zvezda            83%      11-7      6-12        1.21  High                    172               11  Crvena Zvezda without: Jordan Nwora (doubt); Baskonia without: Zacharie Perrin
+29/12 20:00   Hapoel Tel Aviv   Maccabi Tel Aviv    Hapoel Tel Aviv          82%      9-10      4-14        1.23  High                    178               10  Maccabi Tel Aviv without: Yam Madar, Roman Sorkin, Daniel Theis (doubt), Kamar Baldwin (doubt), Iffe Lundberg
+29/12 20:30   Baskonia          Valencia Basket     Valencia Basket          68%      6-12      12-6        1.48  Medium                  178                5  Baskonia without: Zacharie Perrin; Valencia Basket without: Nathan Reuvers
+29/12 21:00   Real Madrid       Dubai Basketball    Real Madrid              66%      10-9      12-6        1.53  Medium                  182                5  Dubai Basketball without: Dwayne Bacon (doubt), McKinley Wright IV (doubt)
+30/12 20:30   Virtus Bologna    Olimpia Milano      Virtus Bologna           64%      10-9      8-10        1.56  Medium                  174                4  Virtus Bologna without: Derrick Alston Jr.; Olimpia Milano without: Marko Guduric
+23/12 20:05   Maccabi Tel Aviv  Anadolu Efes        Anadolu Efes             62%      4-14      7-11        1.61  Medium                  171                4  Maccabi Tel Aviv without: Yam Madar, Roman Sorkin, Daniel Theis (doubt), Kamar Baldwin (doubt), Iffe Lundberg; Anadolu Efes without: Collin Malcolm, Mike James
+29/12 20:45   Partizan          Zalgiris Kaunas     Partizan                 62%      10-9      10-8        1.61  Low                     168                4
+29/12 18:45   Fenerbahce        Panathinaikos       Fenerbahce               61%      14-5      13-5        1.64  Low                     160                3  Fenerbahce without: Shane Larkin, Braxton Key, Nicolo Melli; Panathinaikos without: Nigel Hayes-Davis, Guerschon Yabusele
+30/12 18:30   Anadolu Efes      FC Barcelona        Anadolu Efes             61%      7-11      9-10        1.64  Low                     172                3  Anadolu Efes without: Collin Malcolm, Mike James; FC Barcelona without: Josh Nebo
+23/12 20:30   Olimpia Milano    Paris Basketball    Olimpia Milano           60%      8-10      10-8        1.68  Low                     171                3  Olimpia Milano without: Marko Guduric; Paris Basketball without: Jared Rhoden (doubt), TJ Warren, Tyson Etienne
+30/12 20:00   FC Bayern Munich  Besiktas            FC Bayern Munich         59%      5-14      6-13        1.69  Low                     179                3  Besiktas without: Lonnie Walker IV, Wenyen Gabriel
+30/12 20:45   Paris Basketball  Crvena Zvezda       Crvena Zvezda            58%      10-8      11-7        1.73  Low                     176                2  Paris Basketball without: Jared Rhoden (doubt), TJ Warren, Tyson Etienne; Crvena Zvezda without: Jordan Nwora (doubt)
+23/12 19:00   Zalgiris Kaunas   Valencia Basket     Valencia Basket          55%      10-8      12-6        1.83  Low                     184                1  Valencia Basket without: Nathan Reuvers
+23/12 17:00   Dubai Basketball  Panathinaikos       Panathinaikos            50%      12-6      13-5        1.98  Low                     166                0  Dubai Basketball without: Dwayne Bacon (doubt), McKinley Wright IV (doubt); Panathinaikos without: Nigel Hayes-Davis, Guerschon Yabusele
+
+My model only (no odds found). Home and away columns show wins-losses this season. High = 75% or more, Medium = 62-74%.
+Test on 730 European games: 68% of picks correct. Picks at 80% or more won 113 of 132, at 70-80% 134 of 182, at 60-70% 137 of 209.
+EuroLeague is the hardest to predict: only 57% of 115 test picks were correct.
+Fair price = the decimal price that breaks even if the estimate is right. A lower bookmaker price is poor value.
+Absences are listed for information and are NOT in my model. Data: 23/12/2026. Check line-ups before the game. No result is guaranteed.
+
+
+EUROCUP (24 games, strongest first)
+--------------------------------------------------
+Italian time  Home                      Away                     Pick to win               Estimate  Home W-L  Away W-L  Fair price  Confidence  Expected points  Expected margin  Absences
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+23/12 21:00   La Laguna Tenerife        Skyliners Frankfurt      La Laguna Tenerife             90%       9-1       4-6        1.11  High                    178               16
+30/12 20:00   Napoli Basketball         Neptunas Klaipeda        Napoli Basketball              87%       9-1       2-9        1.15  High                    174               14
+30/12 20:00   Hapoel Jerusalem          Le Mans Sarthe Basket    Hapoel Jerusalem               87%      10-0       4-6        1.15  High                    166               14
+30/12 18:00   Tofas Bursa               Slask Wroclaw            Tofas Bursa                    86%       7-3      1-10        1.16  High                    169               13
+23/12 18:00   Riga Zelli                Hapoel Jerusalem         Hapoel Jerusalem               84%       4-6      10-0        1.19  High                    165               12
+29/12 20:30   Kids&Us Manresa           Balkan Botevgrad         Kids&Us Manresa                84%       5-6       2-9        1.20  High                    158               12
+23/12 20:30   London Lions              U-BT Cluj-Napoca         London Lions                   83%       6-4       4-6        1.21  High                    165               12
+29/12 20:30   Maxima Roma               Siauliai Basketball      Maxima Roma                    82%       5-5       3-7        1.22  High                    168               11
+30/12 19:00   ratiopharm ulm            Lietkabelis Panevezys    ratiopharm ulm                 76%       5-5       5-6        1.32  High                    170                9
+29/12 19:00   Buducnost VOLI Podgorica  Dolomiti Energia Trento  Buducnost VOLI Podgorica       73%       7-4       6-5        1.37  Medium                  178                8
+23/12 20:00   Umana Reyer Venice        Maxima Roma              Umana Reyer Venice             68%       6-4       5-5        1.47  Medium                  172                6
+30/12 19:30   Bosna Sarajevo            Roma Basketball          Bosna Sarajevo                 61%       4-7       5-6        1.63  Low                     170                4
+23/12 20:00   Le Mans Sarthe Basket     Olimpija Ljubljana       Le Mans Sarthe Basket          61%       4-6       4-6        1.63  Low                     157                4
+30/12 18:30   Olimpija Ljubljana        Aris Thessaloniki        Aris Thessaloniki              60%       4-6       9-2        1.68  Low                     161                3
+29/12 20:00   Rostock Seawolves         Derthona Tortona         Rostock Seawolves              59%       4-7       4-7        1.69  Low                     172                3
+29/12 19:30   Cosea JL Bourg-en-Bresse  NINERS Chemnitz          Cosea JL Bourg-en-Bresse       58%       5-6       6-5        1.72  Low                     172                3
+29/12 19:30   PAOK Thessaloniki         Bahcesehir               Bahcesehir                     58%       8-2       9-2        1.74  Low                     170                2
+23/12 18:00   Tofas Bursa               Napoli Basketball        Tofas Bursa                    56%       7-3       9-1        1.77  Low                     174                2
+23/12 17:30   Siauliai Basketball       Turk Telekom Ankara      Turk Telekom Ankara            55%       3-7       3-7        1.82  Low                     166                2
+30/12 18:00   U-BT Cluj-Napoca          Skyliners Frankfurt      U-BT Cluj-Napoca               54%       4-6       4-6        1.84  Low                     182                1
+30/12 18:00   Riga Zelli                San Pablo Burgos         Riga Zelli                     54%       4-6       3-8        1.85  Low                     164                1
+23/12 19:00   ratiopharm ulm            PAOK Thessaloniki        PAOK Thessaloniki              52%       5-5       8-2        1.91  Low                     173                1
+29/12 20:00   Umana Reyer Venice        La Laguna Tenerife       Umana Reyer Venice             51%       6-4       9-1        1.98  Low                     172                0
+29/12 17:30   Turk Telekom Ankara       London Lions             Turk Telekom Ankara            50%       3-7       6-4        1.99  Low                     159                0
+
+My model only (no odds found). Home and away columns show wins-losses this season. High = 75% or more, Medium = 62-74%.
+Test on 730 European games: 68% of picks correct. Picks at 80% or more won 113 of 132, at 70-80% 134 of 182, at 60-70% 137 of 209.
+Absences were not checked for this competition, apart from any shown.
+Fair price = the decimal price that breaks even if the estimate is right. A lower bookmaker price is poor value.
+Absences are listed for information and are NOT in my model. Data: 23/12/2026. Check line-ups before the game. No result is guaranteed.
+
+
+ITALY SERIE A (8 games, strongest first)
+--------------------------------------------------
+Italian time  Home     Away      Pick to win  Estimate  Home W-L  Away W-L  Fair price  Confidence  Expected points  Expected margin  Absences
+----------------------------------------------------------------------------------------------------------------------------------------------
+26/12 20:00   Bologna  Tortona   Bologna           94%      11-1       5-7        1.07  High                    181               17
+27/12 12:00   BC Roma  Cantù     BC Roma           84%       3-9      1-11        1.19  High                    183               11  Cantù without: Davide Moretti
+27/12 17:30   Varese   Treviso   Varese            77%       9-3       7-5        1.29  High                    181                8
+27/12 16:00   Milano   Maxima    Milano            76%       8-4       8-4        1.32  High                    174                8
+27/12 17:00   Trieste  Trento    Trieste           71%       4-8       5-7        1.41  Medium                  179                6
+27/12 18:30   Scafati  Reggiana  Scafati           59%       3-9       3-9        1.69  Low                     170                3
+26/12 20:30   Verona   Venezia   Verona            58%       6-6       8-4        1.73  Low                     176                2
+27/12 12:00   Udine    Napoli    Udine             54%       6-6       9-3        1.84  Low                     168                1
+
+My model only (no odds found). Home and away columns show wins-losses this season. High = 75% or more, Medium = 62-74%.
+Test on 730 European games: 68% of picks correct. Picks at 80% or more won 113 of 132, at 70-80% 134 of 182, at 60-70% 137 of 209.
+Absences were not checked for this competition, apart from any shown.
+Fair price = the decimal price that breaks even if the estimate is right. A lower bookmaker price is poor value.
+Absences are listed for information and are NOT in my model. Data: 23/12/2026. Check line-ups before the game. No result is guaranteed.
+
+
+SPAIN LIGA ENDESA (14 games, strongest first)
+--------------------------------------------------
+Italian time  Home             Away             Pick to win      Estimate  Home W-L  Away W-L  Fair price  Confidence  Expected points  Expected margin  Absences
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+30/12 18:00   Surne Bilbao     iLERNA Lleida    Surne Bilbao          82%       9-4      3-10        1.22  High                    188               11
+30/12 21:00   Unicaja          Monbus Obra      Unicaja               81%       6-7       6-7        1.24  High                    176               11
+27/12 12:00   Asisa Joventut   Kids&Us Manresa  Asisa Joventut        80%       4-9       5-8        1.25  High                    182               10
+30/12 19:30   FIATC Girona     MoraBanc And     FIATC Girona          79%       8-5      1-12        1.27  High                    186               10
+30/12 18:00   Río Breogán      Leyma Coruña     Río Breogán           79%       6-7       4-9        1.27  High                    203               10
+27/12 12:00   Kosner Baskonia  Río Breogán      Kosner Baskonia       75%       9-4       6-7        1.33  Medium                  195                8
+27/12 19:00   FIATC Girona     Valencia Basket  Valencia Basket       70%       8-5       9-4        1.42  Medium                  188                7
+27/12 16:30   Leyma Coruña     Unicaja          Unicaja               69%       4-9       6-7        1.44  Medium                  183                6
+27/12 13:00   La Laguna TFE    Surne Bilbao     La Laguna TFE         69%       9-4       9-4        1.45  Medium                  175                6
+30/12 21:00   UCAM Murcia      Asisa Joventut   UCAM Murcia           68%       7-6       4-9        1.47  Medium                  178                6
+27/12 21:00   Barça            Real Madrid      Real Madrid           65%       8-5      13-0        1.53  Medium                  191                5
+27/12 19:00   Monbus Obra      UCAM Murcia      UCAM Murcia           61%       6-7       7-6        1.64  Low                     180                3
+27/12 16:30   Recoletas Salud  Casademont Zgz   Casademont Zgz        59%      3-10       7-6        1.71  Low                     181                3
+27/12 17:00   MoraBanc And     iLERNA Lleida    MoraBanc And          56%      1-12      3-10        1.77  Low                     191                2
+
+My model only (no odds found). Home and away columns show wins-losses this season. High = 75% or more, Medium = 62-74%.
+Test on 730 European games: 68% of picks correct. Picks at 80% or more won 113 of 132, at 70-80% 134 of 182, at 60-70% 137 of 209.
+Absences were not checked for this competition, apart from any shown.
+Fair price = the decimal price that breaks even if the estimate is right. A lower bookmaker price is poor value.
+Absences are listed for information and are NOT in my model. Data: 23/12/2026. Check line-ups before the game. No result is guaranteed.
+
+
+GERMANY BBL (9 games, strongest first)
+--------------------------------------------------
+Italian time  Home                    Away                   Pick to win             Estimate  Home W-L  Away W-L  Fair price  Confidence  Expected points  Expected margin  Absences
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+26/12 15:00   Phoenix Hagen           Bayern Munich          Bayern Munich                94%       3-8      11-1        1.06  High                    169               21
+26/12 15:00   Rostock Seawolves       Löwen Braunschweig     Rostock Seawolves            91%       9-3      3-10        1.09  High                    174               18
+27/12 18:00   Bamberg Baskets         Würzburg Baskets       Bamberg Baskets              70%       7-5       4-8        1.42  Medium                  172                7
+26/12 20:00   Rasta Vechta            Telekom Baskets Bonn   Telekom Baskets Bonn         67%       5-7       8-4        1.50  Medium                  172                6
+27/12 15:00   Veolia Towers Hamburg   Alba Berlin            Alba Berlin                  65%       4-9       8-5        1.53  Medium                  178                5
+26/12 16:30   Ratiopharm Ulm          Gladiators Trier       Gladiators Trier             64%       5-7       8-3        1.55  Medium                  175                5
+26/12 18:30   MHP Riesen Ludwigsburg  Skyliners Frankfurt    MHP Riesen Ludwigsburg       61%       8-4       7-4        1.65  Low                     172                4
+26/12 20:00   Syntainics MBC          Niners Chemnitz        Syntainics MBC               58%       7-5       5-7        1.74  Low                     173                3
+27/12 16:30   Science City Jena       EWE Baskets Oldenburg  Science City Jena            56%      2-10       4-8        1.78  Low                     160                2
+
+My model only (no odds found). Home and away columns show wins-losses this season. High = 75% or more, Medium = 62-74%.
+Test on 730 European games: 68% of picks correct. Picks at 80% or more won 113 of 132, at 70-80% 134 of 182, at 60-70% 137 of 209.
+Absences were not checked for this competition, apart from any shown.
+Fair price = the decimal price that breaks even if the estimate is right. A lower bookmaker price is poor value.
+Absences are listed for information and are NOT in my model. Data: 23/12/2026. Check line-ups before the game. No result is guaranteed.
+
+
+FRANCE BETCLIC ELITE (8 games, strongest first)
+--------------------------------------------------
+Italian time  Home            Away           Pick to win     Estimate  Home W-L  Away W-L  Fair price  Confidence  Expected points  Expected margin  Absences
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+26/12 18:30   Paris           Saint-Quentin  Paris                96%      12-1      3-10        1.04  High                    186               21
+27/12 18:30   Le Mans         Cholet         Le Mans              87%      10-3       7-6        1.15  High                    178               14
+27/12 16:00   Boulazac        Nanterre 92    Nanterre 92          66%       4-8       9-4        1.51  Medium                  168                5
+27/12 16:30   JL Bourg        Limoges        JL Bourg             63%       4-8       3-9        1.60  Medium                  177                4
+26/12 17:30   Strasbourg      Nancy          Strasbourg           60%       7-6       4-8        1.67  Low                     168                3
+26/12 18:30   Chorale Roanne  Élan Chalon    Chorale Roanne       54%       8-4       6-6        1.85  Low                     171                1
+27/12 16:00   Gravelines      Élan Béarnais  Gravelines           54%       3-9       3-9        1.86  Low                     172                1
+26/12 20:30   ASVEL           JDA Dijon      ASVEL                53%       8-4       8-4        1.90  Low                     179                1
+
+My model only (no odds found). Home and away columns show wins-losses this season. High = 75% or more, Medium = 62-74%.
+Test on 730 European games: 68% of picks correct. Picks at 80% or more won 113 of 132, at 70-80% 134 of 182, at 60-70% 137 of 209.
+Absences were not checked for this competition, apart from any shown.
+Fair price = the decimal price that breaks even if the estimate is right. A lower bookmaker price is poor value.
+Absences are listed for information and are NOT in my model. Data: 23/12/2026. Check line-ups before the game. No result is guaranteed.
+
+
+TURKEY SUPER LIGI (6 games, strongest first)
+--------------------------------------------------
+Italian time  Home                       Away                    Pick to win                Estimate  Home W-L  Away W-L  Fair price  Confidence  Expected points  Expected margin  Absences
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+26/12 16:00   Beşiktaş Fuzul             Biotekno Körfez Basket  Beşiktaş Fuzul                  73%       8-4       6-6        1.36  Medium                  169                7
+26/12 18:30   Glint Çayırova Belediyesi  Anadolu Efes            Anadolu Efes                    71%       3-8       8-3        1.42  Medium                  169                6
+27/12 16:00   Pizzabulls Bandırma Bordo  Esenler Erokspor        Pizzabulls Bandırma Bordo       69%       4-8       4-7        1.45  Medium                  172                5
+26/12 11:00   Yukatel Denizli Basket     Fenerbahçe Tarfin       Fenerbahçe Tarfin               68%       4-7       9-2        1.48  Medium                  172                5
+27/12 13:30   Karşıyaka Basket           Tofaş                   Karşıyaka Basket                59%       6-6       5-7        1.69  Low                     161                2
+26/12 13:30   Galatasaray MCT Technic    Türk Telekom            Galatasaray MCT Technic         52%       5-6       8-4        1.93  Low                     160                0
+
+My model only (no odds found). Home and away columns show wins-losses this season. High = 75% or more, Medium = 62-74%.
+Test on 730 European games: 68% of picks correct. Picks at 80% or more won 113 of 132, at 70-80% 134 of 182, at 60-70% 137 of 209.
+Absences were not checked for this competition, apart from any shown.
+Fixtures come from a results website and were not confirmed on the official site. Two games of the round are missing.
+Fair price = the decimal price that breaks even if the estimate is right. A lower bookmaker price is poor value.
+Absences are listed for information and are NOT in my model. Data: 23/12/2026. Check line-ups before the game. No result is guaranteed.
+
+
+HOCKEY NHL (18 games, strongest first)
+--------------------------------------------------
+Italian time  Home                   Away                   Pick to win           Win incl. OT  Win in 60 min  Draw at 60 min  Fair price  Confidence  Over 4.5  Over 5.5  Absences and fatigue
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+27/12 01:00   Carolina Hurricanes    Pittsburgh Penguins    Carolina Hurricanes            82%            68%             17%        1.22  High             79%       60%  Penguins without: Evgeni Malkin, Rickard Rakell
+28/12 00:00   Columbus Blue Jackets  Edmonton Oilers        Edmonton Oilers                68%            53%             23%        1.47  Medium           73%       51%  Oilers without: Frederik Andersen, Zach Hyman; second game in two days: Jackets
+27/12 04:00   San Jose Sharks        Vegas Golden Knights   Vegas Golden Knights           68%            53%             22%        1.47  Medium           79%       59%  Sharks without: Yaroslav Askarov
+28/12 01:00   New Jersey Devils      Boston Bruins          New Jersey Devils              66%            52%             21%        1.53  Medium           85%       68%  Bruins without: Hampus Lindholm, Nikita Zadorov; second game in two days: Devils and Bruins
+27/12 21:00   Chicago Blackhawks     Philadelphia Flyers    Philadelphia Flyers            65%            50%             23%        1.54  Medium           74%       53%  Blackhawks without: Spencer Knight, Patrick Kane, Bowen Byram, Connor Bedard; Flyers without: Matvei Michkov (doubt), Dan Vladar
+27/12 01:00   Buffalo Sabres         New Jersey Devils      New Jersey Devils              64%            51%             21%        1.55  Medium           83%       65%  Sabres without: Ukko-Pekka Luukkonen
+27/12 02:00   Washington Capitals    Columbus Blue Jackets  Washington Capitals            64%            50%             22%        1.57  Medium           80%       61%  Capitals without: Jakob Chychrun
+28/12 02:00   Anaheim Ducks          Colorado Avalanche     Colorado Avalanche             63%            50%             21%        1.58  Medium           86%       71%  Ducks without: Troy Terry; Avalanche without: Mackenzie Blackwood
+27/12 01:00   Nashville Predators    Detroit Red Wings      Nashville Predators            61%            46%             24%        1.64  Low              71%       49%
+27/12 01:00   Minnesota Wild         Winnipeg Jets          Minnesota Wild                 61%            47%             23%        1.64  Low              75%       54%
+27/12 01:00   Montreal Canadiens     Toronto Maple Leafs    Montreal Canadiens             59%            44%             24%        1.71  Low              73%       51%  Canadiens without: Ivan Demidov; Leafs without: Elvis Merzlikins
+27/12 04:00   Calgary Flames         Vancouver Canucks      Calgary Flames                 58%            45%             23%        1.72  Low              78%       57%  Canucks without: Elias Pettersson, Jake DeBrusk, Thatcher Demko
+27/12 23:00   St. Louis Blues        New York Rangers       St. Louis Blues                57%            44%             23%        1.75  Low              79%       59%  Rangers without: Igor Shesterkin
+27/12 00:00   Florida Panthers       Tampa Bay Lightning    Florida Panthers               54%            41%             24%        1.85  Low              77%       57%  Lightning without: Brandon Hagel
+28/12 01:00   New York Islanders     Ottawa Senators        Ottawa Senators                53%            40%             25%        1.88  Low              68%       45%  Islanders without: Ilya Sorokin, Bo Horvat; second game in two days: Islanders
+28/12 01:00   Montreal Canadiens     Dallas Stars           Dallas Stars                   52%            39%             25%        1.91  Low              67%       44%  Canadiens without: Ivan Demidov; Stars without: Jason Robertson (doubt), Tyler Seguin, Mikko Rantanen; second game in two days: Canadiens
+27/12 01:00   Boston Bruins          New York Islanders     New York Islanders             52%            39%             24%        1.93  Low              76%       54%  Bruins without: Hampus Lindholm, Nikita Zadorov; Islanders without: Ilya Sorokin, Bo Horvat
+27/12 04:00   Los Angeles Kings      Utah Mammoth           Los Angeles Kings              50%            38%             23%        2.00  Low              78%       58%  Kings without: Kevin Fiala, Darcy Kuemper
+
+My model only: no odds were published yet for these games. Fair price is for a win including overtime and penalties.
+Test on 165 December games: 58% of picks correct. Picks at 70-80% won 15 of 21. Over 4.5 came in 81% of the time (78% predicted).
+Fair price = the decimal price that breaks even if the estimate is right. A lower bookmaker price is poor value.
+Absences are listed for information and are NOT in my model. Data: 23/12/2026. Check line-ups before the game. No result is guaranteed.
